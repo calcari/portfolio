@@ -85,10 +85,6 @@ export function AppShell({
 
         <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
           <SheetContent side="left" className="w-72 p-0">
-            <SheetHeader className="sr-only">
-              <SheetTitle>Navigation</SheetTitle>
-              <SheetDescription>Navigation de l&apos;application</SheetDescription>
-            </SheetHeader>
             <AppSidebar
               className="w-full border-0"
               realisationNavItems={realisationNavItems}

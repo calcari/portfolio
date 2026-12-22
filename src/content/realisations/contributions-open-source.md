@@ -12,7 +12,7 @@ Il s'agit de bibliothèques connues de l’écosystème JavaScript :
 - **TanStack DB**, une librairie de gestion de données côté client de Tanner Linsley. TanStack est une suite d'outils très répandue dans la communauté React (TanStack Query, anciennement React Query, et TanStack Table en sont les plus connus). TanStack DB fait partie des projets les plus récents, encore en bêta au moment de ma contribution.
 - **styled-vanilla-extract**, une librairie de styling maintenue par Wout Mertens, l’un des mainteneurs principaux du framework Qwik (projet initié par Misko Hevery, le créateur d'Angular).
 
-## Remonter à la source plutôt que contourner
+## Objectifs, enjeux et risques
 
 Quand on construit un projet sur des librairies open source, on en dépend directement. Face à un comportement inattendu, la réaction naturelle est de trouver une alternative ou de contourner le problème dans son propre code. J'ai parfois choisi de remonter jusqu'à son origine dans la librairie elle-même : corriger à la source évite d'accumuler des contournements qui alourdissent le code et masquent le vrai problème, et de ne pas rester bloqué le temps qu'un mainteneur s'en saisisse.
 
@@ -35,7 +35,7 @@ N'ayant pas encore une connaissance assez fine du fonctionnement interne d'un OR
 - L'UI est plus stable, il n'y a pas de nombreux loaders/spinners qui affichent des états de chargement en cascade. L'utilisateur voit un seul état de chargement, puis des données chargées et propres.
 - La rédaction des composants est simplifiée car les développeurs ne travaillent qu'avec des données chargées. Il n'y a plus besoin de gérer de valeurs vides ou null pendant le chargement.
 
-Le bug était flagrant dès l'utilisation de TanStack DB combiné à Suspense : les données s'affichaient, mais restaient ensuite figées. Concrètement, une nouvelle requête n'était pas déclenchée quand un paramètre changeait, par exemple quand l'identifiant du client dans l'URL passait d'une fiche à une autre. C'est un scénario difficile à reproduire dans un test automatisé, parce qu'il implique une vraie navigation : ce n'est pas le premier rendu qui pose problème, mais le passage de l'un à l'autre.
+Le bug était flagrant dès l'utilisation de TanStack DB combiné à Suspense : les premières données s'affichaient, mais l'UI restait ensuite bloquée sur ces premières données. Concrètement, une nouvelle requête était bien déclenchée quand un paramètre changeait, par exemple quand l'identifiant du client dans l'URL passait d'une fiche à une autre, mais son résultat ne s'affichait pas. C'est un scénario difficile à reproduire dans un test automatisé, parce qu'il implique une vraie navigation : ce n'est pas le premier rendu qui pose problème, mais le passage de l'un à l'autre. J'ai donc fourni une démonstration reproductible sur StackBlitz dans la pull request.
 
 Rencontrer un bug sur une librairie encore en bêta n'a pas été une grande surprise. Comme il y a un risque réel à fonder un projet sur un outil instable, je m'étais d'abord donné pour objectif d'évaluer si c'était une option réaliste, en explorant l'intégration d'un cas simple mais complet. C'est justement pendant cette phase d'essai que j'ai repéré le bug.
 
@@ -67,9 +67,9 @@ Les échanges se sont faits directement avec les mainteneurs : Martin Adamek pou
 
 Les contributions sont toujours visibles publiquement :
 
-- MikroORM : [issue #2407](https://github.com/mikro-orm/mikro-orm/issues/2407) (et deux autres issues liées), qui ont abouti à des corrections par le mainteneur
-- TanStack DB : [pull request #1427](https://github.com/TanStack/db/pull/1427)
-- styled-vanilla-extract : [pull request #26](https://github.com/wmertens/styled-vanilla-extract/pull/26)
+- MikroORM : [issue #2407](https://github.com/mikro-orm/mikro-orm/issues/2407), ouverte le 11 novembre 2021 et clôturée le 18 novembre 2021 après correction, ainsi que deux autres issues liées.
+- TanStack DB : [pull request #1427](https://github.com/TanStack/db/pull/1427), ouverte le 28 mars 2026 et fusionnée le 31 mars 2026.
+- styled-vanilla-extract : [pull request #26](https://github.com/wmertens/styled-vanilla-extract/pull/26), ouverte le 11 décembre 2023 et fusionnée le 5 janvier 2024.
 
 Le cas MikroORM m'a appris à assumer mes limites : ouvrir une issue argumentée avec une piste, sans surévaluer ma capacité à corriger seul un système dont je ne maîtrisais pas tous les rouages.
 

@@ -31,7 +31,7 @@ export function HeroContent({ className }: { className?: string }) {
             Franck Calcari
           </h1>
           <p className="text-sm sm:text-base text-muted-foreground sm:text-lg">
-            Expert en ingénierie logicielle
+            Développeur web full-stack
           </p>
         </div>
 

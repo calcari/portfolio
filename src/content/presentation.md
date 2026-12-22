@@ -22,6 +22,8 @@ Je veux surtout consolider un profil capable d’intervenir sur l’ensemble de 
 
 Plus largement, plusieurs années d’implication dans un **[projet entrepreneurial de cours particuliers à domicile](/parcours/escola-gestation)** ont beaucoup compté dans ma façon de voir le travail. Cette expérience a été forte humainement, collectivement comme individuellement : apprendre à se soutenir dans les moments difficiles, à célébrer les réussites, à travailler sous pression et à avancer malgré l’incertitude. Elle m’a aussi aidé à mieux comprendre comment fonctionne une organisation et à prendre davantage de recul sur ce que je veux construire par la suite. Le **[mastère Expert en Ingénierie du Logiciel](/parcours/iscod)** s’inscrit dans cette continuité, en m’aidant à formaliser et à approfondir des acquis construits d’abord par la pratique.
 
+Je souhaite aussi terminer [Compo Assistant](/realisations/side-projects), pour aider un club d’échecs à composer ses équipes dès la saison 2027-2028.
+
 ## Mes qualités humaines
 
 L’une de mes principales qualités est la **persévérance**. Une part importante de mon parcours s’est construite en **autodidacte**, sur des sujets vastes et parfois intimidants. J’ai appris à ne pas reculer face à un domaine nouveau, à accepter une phase d’inconfort et à continuer jusqu’à obtenir une compréhension exploitable, même lorsque le cadre n’était pas parfaitement stabilisé.

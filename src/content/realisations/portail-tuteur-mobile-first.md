@@ -10,6 +10,8 @@ J’ai travaillé sur ce portail pendant mon alternance à l’[ISCOD](/parcours
 
 Avant le portail tuteur, une partie de cette relation reposait encore sur des échanges dispersés : mails, appels, formulaires distincts et relances manuelles.
 
+## Objectifs, enjeux et risques
+
 L’enjeu était aussi de donner aux tuteurs un accès simple aux actions qui rythment leur relation avec Pedagome. Ils consultent souvent ces informations depuis leur téléphone, entre deux cours ou en déplacement.
 
 ## Réduire les échanges manuels

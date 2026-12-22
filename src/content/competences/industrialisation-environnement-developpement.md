@@ -4,9 +4,9 @@
 
 Il y a une différence entre un projet qui fonctionne et un projet qui peut fonctionner durablement : avec plusieurs intervenants, sur plusieurs machines, déployé régulièrement, sans que chaque modification devienne une source d’incertitude.
 
-C'est une erreur critique de faire reposer la qualité du code et des déploiement sur la seule rigueur des développeurs. Une fois le projet correctement stucturé, leur énergie peut être redirigée vers des taches qui apportent vraiement de la valeur. 
+C'est une erreur critique de faire reposer la qualité du code et des déploiements sur la seule rigueur des développeurs. Une fois le projet correctement structuré, leur énergie peut être redirigée vers des tâches qui apportent vraiment de la valeur.
 
-En industrialiser l'environnement de développement, les zones d’incertitude sont réduites : mêmes dépendances pour tout le monde, scripts de vérification fiables, builds reproductibles, déploiements contrôlés et tests capables de bloquer les erreurs les plus coûteuses avant la production. C’est une manière de protéger le projet contre les écarts invisibles qui finissent par faire perdre du temps. 
+En industrialisant l'environnement de développement, les zones d’incertitude sont réduites : mêmes dépendances pour tout le monde, scripts de vérification fiables, builds reproductibles, déploiements contrôlés et tests capables de bloquer les erreurs les plus coûteuses avant la production. C’est une manière de protéger le projet contre les écarts invisibles qui finissent par faire perdre du temps.
 
 Ce sujet est aussi devenu un enjeu de sécurité. Les attaques récentes contre la chaîne de livraison logicielle montrent qu’un projet peut être compromis avant même que le code applicatif soit exécuté : dépendances, secrets, scripts de publication, artefacts, workflows CI/CD. En mai 2026, la campagne Mini Shai-Hulud a par exemple touché de nombreux packages `npm` et `PyPI`, notamment dans les écosystèmes TanStack, Mistral AI, UiPath, OpenSearch et Guardrails AI. Source : [SC Media, 12 mai 2026](https://www.scworld.com/news/mini-shai-hulud-attack-compromises-hundreds-of-npm-pypi-packages).
 
@@ -32,6 +32,8 @@ J’ai également veillé à rendre l’installation des dépendances plus prév
 
 ## Mon autocritique
 
+J’ai un niveau confirmé dans l’industrialisation de mes projets.
+
 C’est une compétence que j’ai développée plus tard que d’autres. Dans mes premières années en développement, je me concentrais surtout sur le fait de produire quelque chose qui fonctionne, pas sur la façon dont l’environnement était structuré. Le mastère et les besoins réels de Pedagome m’ont obligé à rattraper ce retard.
 
 Mon principal point de vigilance est de ne pas surindustrialiser. Un pipeline, un cache ou une stratégie de déploiement peut faire gagner beaucoup de temps une fois stabilisé, mais sa mise en place prend souvent plus de temps que prévu. Il faut donc dimensionner l’outillage au projet, à l’équipe et au niveau de risque réel.
@@ -43,6 +45,8 @@ Dans mon cas, certains compromis restent assumés. Par exemple, les tests s’ex
 À moyen terme, les sujets qui m’intéressent le plus sont ceux que l’on rencontre dans des environnements plus structurés : observabilité, orchestration de containers, supervision et procédures de reprise. L’idée n’est pas de devenir spécialiste infrastructure au sens strict, mais de mieux comprendre les contraintes et les critères de qualité des profils DevOps avec lesquels je peux être amené à travailler.
 
 Avec l’arrivée des agents IA dans le développement, ce sujet devient encore plus important. Un agent peut proposer une correction, exécuter des tests ou ouvrir une pull request, mais seulement si le projet possède déjà un environnement fiable : scripts clairs, typage, tests automatisés, conventions et pipeline `CI/CD`. Autrement les conséquences seront lourdes. L’industrialisation sert donc aussi à rendre les contributions plus sûres, qu’elles viennent d’un développeur, d’un stagiaire ou d’un outil automatisé.
+
+Pour progresser, je pourrais faire relire mes pipelines par un développeur expérimenté et appliquer ses recommandations.
 
 ## Réalisations rattachées à cette compétence
 

@@ -48,7 +48,7 @@ export const realisations: CardMeta[] = [
   },
   {
     slug: "side-projects",
-    title: "Side projects",
+    title: "Planifier un séjour et organiser une équipe d’échecs",
     subtitle: "Expérimentations et projets personnels.",
     image: "/images/realisations/vignette-side-projects.png",
   },

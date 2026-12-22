@@ -4,7 +4,7 @@
 
 Je ne réduis pas l’organisation au fait de tenir une liste de tâches ou de cocher des cases. Dans un projet technique, elle sert surtout à transformer des besoins dispersés en plan de travail réaliste : distinguer ce qui structure l’activité, ce qui améliore l’expérience, ce qui peut attendre, et ce qui risque de consommer beaucoup de temps pour un bénéfice limité.
 
-La priorisation ne peut donc pas se limiter à des catégories comme basse, moyenne ou haute. Dans un article sur la [priorisation des tâches de développement sous pression](https://medium.com/@devrmichael/how-to-prioritize-tasks-as-a-developer-especially-under-pressure-af2534b07e04), Michael Siddiqi insiste sur la différence entre ce qui est utile, ce qui est urgent, et ce qui peut attendre sans bloquer le cœur du produit. C’est exactement ce que je cherche à clarifier dans un contexte métier : valeur réelle, coût de développement, dépendances, et risque de dispersion.
+La priorisation ne peut donc pas se limiter à des catégories comme basse, moyenne ou haute. Dans un article sur la [priorisation des tâches de développement sous pression](https://medium.com/@devrmichael/how-to-prioritize-tasks-as-a-developer-especially-under-pressure-af2534b07e04), publié le 23 juillet 2025, Michael Siddiqi insiste sur la différence entre ce qui est utile, ce qui est urgent, et ce qui peut attendre sans bloquer le cœur du produit. C’est exactement ce que je cherche à clarifier dans un contexte métier : valeur réelle, coût de développement, dépendances, et risque de dispersion.
 
 ## Mes éléments de preuve
 
@@ -32,13 +32,18 @@ Cette méthode a rendu la feuille de route plus lisible. Les demandes n’étaie
 
 ## Mon autocritique
 
+Mon niveau est **opérationnel, mais encore à consolider** en organisation et en priorisation.
+
 Je dois surtout veiller à ne pas laisser les petites demandes prendre trop de place. Elles sont visibles, rapides à traiter et donnent l’impression que l’outil progresse. À l’inverse, les chantiers structurants demandent plus de temps avant de produire des résultats visibles. Ces sujets doivent rester protégés, même lorsqu’ils avancent plus lentement.
 
 ## Mon évolution dans cette compétence
 
 Je veux surtout mieux outiller cette priorisation, mieux la formaliser : garder un backlog plus lisible, revoir les demandes à intervalles réguliers, et expliciter pour chaque sujet la décision prise : développer, simplifier, reporter ou traiter par une procédure interne.
 
+Pour m’autoformer, je pourrais comparer mes estimations au temps réellement passé sur [Compo Assistant](/realisations/side-projects), dont je vise la mise en service avant la saison 2027-2028.
+
 ## Réalisations rattachées à cette compétence
 
 - [Monorepo Dopple](/realisations/industrialiser-environnement-dev)
 - [Portail tuteur mobile-first](/realisations/portail-tuteur-mobile-first)
+- [Planifier un séjour et organiser une équipe d’échecs](/realisations/side-projects)

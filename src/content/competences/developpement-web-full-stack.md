@@ -24,7 +24,11 @@ Le flux a été inversé : au lieu de contacter les tuteurs un par un, l'équipe
 
 J'ai travaillé sur le frontend (interface tuteur, pages de profil élève, consultation des cours), sur le backend (API de déclaration de cours, intégration des notifications push), sur la base de données (modèle pour les offres, les réponses, les cours déclarés et leur état), et sur le cycle de vie des notifications (offre ouverte, acceptée, expirée).
 
+Lien vers la réalisation : [Portail tuteur mobile-first](/realisations/portail-tuteur-mobile-first).
+
 ## Mon autocritique
+
+J’estime avoir un niveau avancé en développement web full-stack, sur les applications métier que je développe.
 
 Je me sens à l'aise sur l'ensemble de la pile, aussi bien sur les interfaces que sur les API, la modélisation des données ou la logique serveur. Ma limite actuelle concerne surtout les problèmes de performance et de montée en charge à grande échelle. Les leviers sont connus : plusieurs instances backend, politiques de cache, sharding. Les avoir identifiés ne remplace pas l'expérience de les avoir mis en œuvre sur un système réellement sous pression.
 
@@ -35,7 +39,6 @@ Je veux rester à jour sur les évolutions de l'écosystème web, qui bouge vite
 ## Réalisations rattachées à cette compétence
 
 - [Portail tuteur mobile-first](/realisations/portail-tuteur-mobile-first)
-- [Side projects](/realisations/side-projects)
+- [Planifier un séjour et organiser une équipe d’échecs](/realisations/side-projects)
 - [API Tiers de prestations](/realisations/api-tiers-de-prestations)
 - [Monorepo Dopple](/realisations/industrialiser-environnement-dev)
-

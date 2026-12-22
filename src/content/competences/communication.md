@@ -4,7 +4,7 @@
 
 Dans un projet logiciel, une bonne partie des problèmes vient simplement d’une information qui circule mal. Une demande floue, un bug décrit trop vite ou une décision technique mal comprise peuvent faire perdre beaucoup de temps.
 
-Aujourd’hui, les équipes logicielles travaillent beaucoup par écrit : tickets, pull requests, documentation, messages. C’est encore plus vrai avec le travail asynchrone ou à distance. Le [handbook GitLab sur la communication asynchrone](https://handbook.gitlab.com/handbook/company/culture/all-remote/asynchronous/) insiste par exemple sur le lien entre travail asynchrone et documentation claire. Dans ce contexte, bien formuler un problème ou une décision fait directement partie du travail de développeur.
+Aujourd’hui, les équipes logicielles travaillent beaucoup par écrit : tickets, pull requests, documentation, messages. C’est encore plus vrai avec le travail asynchrone ou à distance. Le [handbook GitLab sur la communication asynchrone](https://handbook.gitlab.com/handbook/company/culture/all-remote/non-linear-workday/) mis à jour le 30 octobre 2026 insiste par exemple sur le lien entre travail asynchrone et documentation claire. Dans ce contexte, bien formuler un problème ou une décision fait directement partie du travail de développeur.
 
 Pour moi, bien communiquer ne veut pas dire tout expliquer ou imposer sa vision. Il faut surtout comprendre ce que l’autre personne essaie de faire, puis lui donner ce qui est utile pour avancer.
 
@@ -28,7 +28,7 @@ Lien vers la réalisation : [Contributions open source](/realisations/contributi
 
 ### Accompagner un profil moins expérimenté
 
-J’ai développé cette compétence en accompagnant un profil moins expérimenté sur une base de code existante. Je devais lui expliquer comment le projet était organisé, pourquoi certaines conventions existaient, et comment éviter des erreurs d’intégration. Cela m’a obligé à rendre plus explicites des raisonnements que je gardais parfois pour moi. L’accompagnement est devenu plus fluide et moins dépendant d’aller-retours permanents. Outre le gain de temps, ça m'a permis de faire évoluer ma posture managériale.
+J’ai développé cette compétence en accompagnant un profil moins expérimenté sur une base de code existante. Je devais lui expliquer comment le projet était organisé, pourquoi certaines conventions existaient, et comment éviter des erreurs d’intégration. Cela m’a obligé à rendre plus explicites des raisonnements que je gardais parfois pour moi. L’accompagnement est devenu plus fluide et moins dépendant d’allers-retours permanents. Outre le gain de temps, ça m'a permis de faire évoluer ma posture managériale.
 
 Lien vers la réalisation : [Portail tuteur mobile-first](/realisations/portail-tuteur-mobile-first)
 

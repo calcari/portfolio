@@ -6,7 +6,7 @@ La comptabilité et la paie concernent aussi les systèmes d’information. Dans
 
 Les entreprises ont souvent besoin de profils capables de faire le lien entre le système d’information, les règles métier et les exigences comptables ou sociales.
 
-Ce sujet devient encore plus concret avec la réforme de la facturation électronique. L’administration fiscale indique que toutes les entreprises devront pouvoir recevoir et éditer des factures électroniques à partir du 1er septembre 2026. Source : [impots.gouv.fr](http://impots.gouv.fr). Cela renforce l’importance de systèmes capables de produire des données comptables fiables, structurées et interopérables.
+Ce sujet devient encore plus concret avec la réforme de la facturation électronique. L’administration fiscale indique que toutes les entreprises concernées devront pouvoir recevoir et émettre des factures électroniques au plus tard le 1er septembre 2027. Source : [impots.gouv.fr](https://www.impots.gouv.fr/professionnel/je-decouvre-la-facturation-electronique). Cela renforce l’importance de systèmes capables de produire des données comptables fiables, structurées et interopérables.
 
 ## Mes éléments de preuve
 
@@ -30,7 +30,7 @@ Ce travail m’a confirmé deux points : je suis à l’aise avec les cahiers te
 
 Mon niveau est solide sur les cas que j’ai réellement traités. Je suis capable de comprendre la logique comptable et sociale d’un problème, de repérer les zones à risque et de traduire ces règles dans des outils. Le fait de travailler avec la validation annuelle d’un comptable, sans corrections majeures, m’a donné un niveau de confiance réel dans ce périmètre.
 
-La comptabilité est un domaine réglementé, avec beaucoup de règles particulières, et je ne peux ni remplacer un comptable légalement, ni prétendre avoir sa profondeur de métier. Mon niveau est fort sur les cas que j’ai dû affronter, moins sur l’ensemble du champ comptable pris au sens large.
+La comptabilité est un domaine réglementé, avec beaucoup de règles et de spécificités, et je ne peux ni remplacer un comptable légalement, ni prétendre avoir sa profondeur de métier. Mon niveau est fort sur les cas que j’ai dû affronter, moins sur l’ensemble du champ comptable pris au sens large.
 
 Cette compétence m’a aussi appris quelque chose d’utile pour l’ingénierie logicielle en général : lorsqu’un sujet paraît sec, normé ou peu attractif, il est préférable d’essayer de le comprendre au lieu de le contourner par réflexe. Dans beaucoup d’entreprises, c’est justement là que se trouvent des besoins importants et des problèmes mal traités.
 
@@ -38,7 +38,7 @@ Cette compétence m’a aussi appris quelque chose d’utile pour l’ingénieri
 
 À moyen terme, l’objectif n’est pas de devenir comptable de métier, mais d’être encore plus crédible sur l’interface entre logiciel, comptabilité et conformité. Cette compétence peut être utile dans des contextes où les développeurs doivent interagir avec des flux comptables, des obligations déclaratives ou des outils financiers.
 
-La progression peut passer par la pratique, les échanges avec des professionnels du chiffre et la veille sur les évolutions réglementaires. Si cela devient pertinent dans mon parcours, une VAE de type « Collaborateur comptable » pourrait aussi crédibiliser davantage cet aspect de mon profil.
+Pour progresser, je peux continuer à apprendre dans mon travail, en échangeant avec des professionnels du chiffre et en suivant les évolutions de la réglementation. Si cela devient pertinent dans mon parcours, une VAE de type « Collaborateur comptable » pourrait aussi crédibiliser davantage cet aspect de mon profil.
 
 ## Réalisations rattachées à cette compétence
 

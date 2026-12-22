@@ -6,9 +6,13 @@
 
 Pedagome est un organisme de cours particuliers à domicile situé à Metz. Son activité repose sur la mise en relation entre familles, élèves et tuteurs, avec un suivi commercial, administratif et financier. Pour centraliser ces opérations, l’entreprise utilise Dopple, un ERP métier développé en interne.
 
-En 2023, une évolution importante a concerné l’intégration de l’**avance immédiate de crédit d’impôt** (AICI). Ce dispositif permet aux clients éligibles de ne payer que leur reste à charge au moment du règlement. Dans le fonctionnement classique, une famille devait avancer 100 % du prix des cours, puis attendre le remboursement du crédit d’impôt l’année fiscale suivante. Avec l’avance immédiate, le mécanisme se rapproche d’un tiers payant : la famille ne règle directement que la moitié du montant des cours. L’entreprise se charge ensuite de récupérer l’autre moitié du montant auprès des services de l’état.
+En 2023, une évolution importante a concerné l’intégration de l’**avance immédiate de crédit d’impôt** (AICI). Ce dispositif permet aux clients éligibles de ne payer que leur reste à charge au moment du règlement. Dans le fonctionnement classique, une famille devait avancer 100 % du prix des cours, puis attendre le remboursement du crédit d’impôt l’année fiscale suivante. Avec l’avance immédiate, le mécanisme se rapproche d’un tiers payant : la famille ne règle directement que la moitié du montant des cours. L’entreprise se charge ensuite de récupérer l’autre moitié du montant auprès des services de l’État.
+
+## Objectifs, enjeux et risques
 
 Pour Pedagome, cette évolution était devenue stratégique. Elle réduisait le prix ressenti par les clients et les concurrents avaient déjà commencé à proposer ce fonctionnement. L’intégration touchait donc au SI interne, aux données clients, aux factures et aux échanges avec l’URSSAF.
+
+Pour proposer ce service, il fallait nécessairement passer par l’API Tiers de prestations : l’administration ne fournissait aucune interface pour effectuer les déclarations manuellement. L’objectif était donc de rendre le SI compatible au plus vite avec cette API.
 
 ## Modéliser le parcours AICI dans Dopple
 
@@ -24,7 +28,7 @@ Une activation client, une demande de paiement ou une synchronisation de statut 
 
 L’entreprise ne pouvait pas utiliser directement le service en production. Elle devait d’abord être autorisée à accéder à l’**API Tiers de prestations**. J’ai assuré une partie du suivi des échanges avec les services de l’État et préparé les éléments techniques demandés pour l’homologation.
 
-J’ai étudié la documentation disponible sur [data.gouv.fr](http://data.gouv.fr), puis j’ai utilisé la spécification OpenAPI fournie pour générer automatiquement un client d’API Node.js. Ce client servait de base aux appels vers l’URSSAF : activation d’un client, transmission de demandes de paiement, consultation de statuts et récupération des informations nécessaires au suivi.
+J’ai étudié la documentation disponible sur [data.gouv.fr](https://www.data.gouv.fr/dataservices/api-tiers-de-prestation), puis j’ai utilisé la spécification OpenAPI fournie pour générer automatiquement un client d’API Node.js. Ce client servait de base aux appels vers l’URSSAF : activation d’un client, transmission de demandes de paiement, consultation de statuts et récupération des informations nécessaires au suivi.
 
 L’administration demandait aussi un cahier de test. J’ai donc construit un document décrivant les scénarios exécutés sur l’environnement de test : identification d’un client, gestion des erreurs, transmission d’une demande de paiement et vérification des réponses retournées par l’API. Ce document prouvait que notre infrastructure savait dialoguer correctement avec le service avant l’ouverture en production.
 
@@ -83,4 +87,3 @@ L’absence de webhook ou d’endpoint de suivi clair a aussi montré qu’une A
 - [Qualité du code et architecture](/competences/qualite-code-architecture)
 - [Autonomie](/competences/autonomie-et-autoformation-structuree)
 - [Communication](/competences/communication)
-

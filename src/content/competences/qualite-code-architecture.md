@@ -6,7 +6,7 @@
 
 Des principes comme SOLID, DRY ou KISS donnent des repères utiles, surtout lorsque plusieurs personnes interviennent sur la même base de code. Ils aident à clarifier les responsabilités, à éviter les duplications de logique métier et à garder des solutions assez simples pour rester compréhensibles.
 
-Mais ça ne consiste pas à appliquer machinalement des règles comme "une fonction doit être courte" ou "il faut tout découper". Un découpage trop agressif peut aussi rendre le code difficile à suivre, en obligeant le lecteur à naviguer entre de nombreux fichiers ou en le noyant sous des abstractions pas toujours nécessaires. Cindy Sridharan critique justement cette idée dans [Small Functions considered Harmful](https://copyconstruct.medium.com/small-functions-considered-harmful-91035d316c29) : la difficulté consiste à structurer suffisamment pour rendre le code testable, maintenable et faiblement couplé, sans masquer le flux principal.
+Mais ça ne consiste pas à appliquer machinalement des règles comme "une fonction doit être courte" ou "il faut tout découper". Un découpage trop agressif peut aussi rendre le code difficile à suivre, en obligeant le lecteur à naviguer entre de nombreux fichiers ou en le noyant sous des abstractions pas toujours nécessaires. Cindy Sridharan critique justement cette idée dans [Small Functions considered Harmful](https://copyconstruct.medium.com/small-functions-considered-harmful-91035d316c29), publié le 11 août 2017 : la difficulté consiste à structurer suffisamment pour rendre le code testable, maintenable et faiblement couplé, sans masquer le flux principal.
 
 ## Mes éléments de preuve
 
@@ -32,6 +32,8 @@ Lien vers la réalisation : [Monorepo Dopple](/realisations/industrialiser-envir
 
 ## Mon autocritique
 
+J’ai une maîtrise solide de la qualité du code et de l’architecture sur les projets que je maintiens.
+
 J’ai surtout travaillé sur des projets dont je pouvais garder une vision assez complète. C’est formateur, car les conséquences d’un mauvais découpage deviennent vite visibles. En revanche, je connais moins les contraintes d’une architecture maintenue par plusieurs équipes, avec des frontières de modules plus strictes et des conventions partagées à grande échelle.
 
 Je retiens surtout qu’une règle de qualité fonctionne mieux lorsqu’elle est portée par le code ou par les outils. Le typage, les signatures de fonctions, les interfaces, les tests ou les linters évitent de dépendre uniquement de la vigilance humaine. Bien conçus, ils orientent naturellement vers le bon usage.
@@ -46,4 +48,4 @@ Je veux progresser en me confrontant à des bases de code plus grandes et plus c
 - [Monorepo Dopple](/realisations/industrialiser-environnement-dev)
 - [Portail tuteur mobile-first](/realisations/portail-tuteur-mobile-first)
 - [Contributions open source](/realisations/contributions-open-source)
-- [Side projects](/realisations/side-projects)
+- [Planifier un séjour et organiser une équipe d’échecs](/realisations/side-projects)

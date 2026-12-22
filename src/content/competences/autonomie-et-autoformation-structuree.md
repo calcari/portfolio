@@ -4,7 +4,7 @@
 
 Je ne réduis pas l’autonomie au fait de travailler seul. Dans mon métier, elle se joue surtout au moment d’entrer sur un sujet inconnu : identifier ce qu’il faut comprendre, choisir des sources pertinentes, tester, puis valider l’apprentissage par un résultat concret. Autrement dit, apprendre seul, mais sans apprendre au hasard.
 
-L’autoformation devient d’autant plus importante que la connaissance technique est plus accessible que jamais, notamment avec l’IA générative. C’est un avantage, mais aussi un piège : on peut obtenir des réponses très vite sans vraiment comprendre ce qu’on manipule. Un article de l’UNESCO sur l’[enseignement de la programmation à l’ère de l’IA](https://www.unesco.org/en/articles/coding-dead-teaching-computer-programming-age-ai) rappelle justement que les outils d’IA peuvent aider à écrire ou expliquer du code, mais que l’apprentissage des bases reste nécessaire pour comprendre, tester et utiliser correctement ce code. Le fait d’avoir développé cette capacité avant la diffusion grand public de ces outils m’a donné un recul utile pour tirer le meilleur de ces outils. J’y vois un bon support pédagogique, à condition de garder une vraie rigueur sur la compréhension, la vérification et la mise en pratique.
+L’autoformation devient d’autant plus importante que la connaissance technique est plus accessible que jamais, notamment avec l’IA générative. C’est un avantage, mais aussi un piège : on peut obtenir des réponses très vite sans vraiment comprendre ce qu’on manipule. Un article de l’UNESCO, publié le 3 décembre 2025, sur l’[enseignement de la programmation à l’ère de l’IA](https://www.unesco.org/en/articles/coding-dead-teaching-computer-programming-age-ai) rappelle justement que les outils d’IA peuvent aider à écrire ou expliquer du code, mais que l’apprentissage des bases reste nécessaire pour comprendre, tester et utiliser correctement ce code. Le fait d’avoir développé cette capacité avant la diffusion grand public de ces outils m’a donné un recul utile pour tirer le meilleur de ces outils. J’y vois un bon support pédagogique, à condition de garder une vraie rigueur sur la compréhension, la vérification et la mise en pratique.
 
 ## Mes éléments de preuve
 
@@ -28,9 +28,11 @@ Je souhaite conserver cette capacité d’autoformation, car elle reste très ut
 
 Le fait de suivre un cursus à l’ISCOD va justement dans ce sens. Cette formation me permet d’équilibrer mon profil, d’apporter un cadre plus académique à certains acquis et de consolider ce que j’ai appris seul. Je veux garder cette autonomie, tout en la complétant par des apports plus formels, afin d’être à l’aise aussi bien dans l’apprentissage autodirigé que dans des environnements de travail plus cadrés.
 
+[Compo Assistant](/realisations/side-projects) me sert aussi de support d’autoformation, avec un objectif de mise en service avant la saison 2027-2028.
+
 ## Réalisations rattachées à cette compétence
 
 - [API Tiers de prestations](/realisations/api-tiers-de-prestations)
 - [Monorepo Dopple](/realisations/industrialiser-environnement-dev)
 - [Contributions open source](/realisations/contributions-open-source)
-- [Side projects](/realisations/side-projects)
+- [Planifier un séjour et organiser une équipe d’échecs](/realisations/side-projects)

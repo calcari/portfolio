@@ -10,6 +10,8 @@ Pendant mon alternance à l’[ISCOD](/parcours/iscod), entre 2024 et 2026, Dopp
 
 Ces briques vivaient dans plusieurs dépôts distincts, avec des gestionnaires de paquets, des versions et des configurations qui évoluaient séparément. Cela restait acceptable tant que l’usage était surtout interne. Les erreurs pouvaient gêner l’équipe administrative, mais elles restaient rattrapables dans une certaine mesure.
 
+## Objectifs, enjeux et risques
+
 Avec la multiplication des fonctionnalités exposées à des publics externes (clients, prospects ou tuteurs), ce fonctionnement n’était plus acceptable. Un problème sur un formulaire d’inscription, une candidature ou un parcours public pouvait directement bloquer un utilisateur. L’enjeu dépassait donc l’organisation du code : il fallait rendre l’ensemble plus fiable avant chaque mise en production.
 
 ## Transition vers un monorepo

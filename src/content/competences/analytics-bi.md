@@ -6,7 +6,7 @@ La data et la BI consistent à rendre des données assez fiables et lisibles pou
 
 Dans un projet logiciel, ce sujet commence souvent avant le tableau de bord. La manière de modéliser les objets métier conditionne ensuite ce que l’on pourra mesurer ou non.
 
-Les outils ont changé, mais le besoin est ancien : suivre une activité, repérer les écarts et comprendre où partent les ressources. Un article du [Guardian](https://www.theguardian.com/science/2025/mar/15/stone-tablets-mesopotamia-iraq-red-tape-bureaucracy) sur des tablettes administratives découvertes à Girsu, en Mésopotamie, montre que des organisations suivaient déjà les échanges, les dépenses et les rendements des parcelles il y a plus de 4 000 ans. Aujourd’hui, les volumes et les outils sont différents, mais le problème reste proche : produire une information assez fiable pour être utilisée.
+Les outils ont changé, mais le besoin est ancien : suivre une activité, repérer les écarts et comprendre où partent les ressources. Un article du [Guardian, publié le 15 mars 2025](https://www.theguardian.com/science/2025/mar/15/stone-tablets-mesopotamia-iraq-red-tape-bureaucracy) sur des tablettes administratives découvertes à Girsu, en Mésopotamie, montre que des organisations suivaient déjà les échanges, les dépenses et les rendements des parcelles il y a plus de 4 000 ans. Aujourd’hui, les volumes et les outils sont différents, mais le problème reste proche : produire une information assez fiable pour être utilisée.
 
 ## Mes éléments de preuve
 
@@ -42,7 +42,7 @@ Mon principal point de vigilance est de ne pas faire dire trop de choses aux don
 
 ## Mon évolution dans cette compétence
 
-À moyen terme, j’aimerais surtout collaborer avec un profil plus orienté data, pour mieux comprendre les contraintes techniques d’une équipe data en conditions réelles : organisation des traitements, vérification des résultats, mise à jour régulière des données, passage en production et maintenance. Cela m’aiderait à concevoir des applications qui s’intègrent mieux dans une chaîne de pilotage plus structurée.
+À moyen terme, j’aimerais surtout apprendre par la pratique auprès d’un profil plus expérimenté en data, pour mieux comprendre les contraintes techniques d’une équipe data en conditions réelles : organisation des traitements, vérification des résultats, mise à jour régulière des données, passage en production et maintenance. Cela m’aiderait à concevoir des applications qui s’intègrent mieux dans une chaîne de pilotage plus structurée.
 
 ## Réalisations rattachées à cette compétence
 
