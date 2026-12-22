@@ -82,7 +82,7 @@ export function AppSidebar({
           </Button>
           <Button variant="ghost" size="icon" asChild>
             <a
-              href="https://www.linkedin.com/in/franckcalcari"
+              href="https://fr.linkedin.com/in/franck-calcari"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
